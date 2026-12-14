@@ -83,7 +83,7 @@ export default function Admin() {
   const lbTotal = lb ? Object.values(lb).reduce((a, b) => a + b, 0) : 0;
 
   return (
-    <Space direction="vertical" size="large" style={{ width: '100%' }}>
+    <Space direction="vertical" size="large" style={{ width: '100%', marginTop: 20 }}>
       <Typography.Title level={2} style={{ margin: 0 }}><ClusterOutlined /> Hậu trường Kubernetes</Typography.Title>
       {error && <Alert type="error" showIcon message={error} />}
       {cluster && !cluster.inCluster && <Alert type="info" showIcon message="Backend đang chạy ngoài Kubernetes nên không có thông tin cụm." />}

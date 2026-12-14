@@ -1,4 +1,4 @@
-# K8s Phone Store
+# 3AM Store
 
 Cửa hàng điện thoại 3 tầng triển khai trên **Kubernetes**: giao diện **React + Ant Design**, API **Node.js Express**, cơ sở dữ liệu **MySQL 8**.
 Dự án minh họa khả năng **tự mở rộng (HPA)**, **cân bằng tải**, **tự phục hồi**, **lưu trữ bền vững (PVC)** và **cập nhật không gián đoạn** qua kịch bản *Flash Sale 200 khách cùng lúc*.

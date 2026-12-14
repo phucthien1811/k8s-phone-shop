@@ -4,11 +4,12 @@ import { BrowserRouter } from 'react-router-dom';
 import { ConfigProvider, App as AntApp } from 'antd';
 import viVN from 'antd/locale/vi_VN';
 import App from './App';
+import './styles.css';
 import { CartProvider } from './cart';
 
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>
-    <ConfigProvider locale={viVN} theme={{ token: { colorPrimary: '#d4380d', borderRadius: 8 } }}>
+    <ConfigProvider locale={viVN} theme={{ token: { colorPrimary: '#ff5a1f', borderRadius: 10, fontFamily: "'Be Vietnam Pro', -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" } }}>
       <AntApp>
         <BrowserRouter>
           <CartProvider>

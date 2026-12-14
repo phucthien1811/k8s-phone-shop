@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: frontend
-          image: thientiy/phone-shop-frontend:v1
+          image: thientiy/phone-shop-frontend:ui-3am
           ports:
             - containerPort: 80
           resources:
